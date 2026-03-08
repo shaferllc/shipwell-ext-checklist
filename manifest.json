@@ -1,0 +1,6 @@
+{
+  "id": "checklist",
+  "name": "Release checklist",
+  "version": "1.0.0",
+  "description": "Per-project checklist for release steps: version bump, changelog, tests, tag, and more."
+}
